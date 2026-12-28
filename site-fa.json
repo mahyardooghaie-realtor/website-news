@@ -1,5 +1,5 @@
 {
- "css": "html[lang=fa] .property-card__title a{display:block;direction:ltr;unicode-bidi:isolate;text-align:right}",
+ "css": "html[lang=fa] .property-card__title a{display:block;direction:ltr;unicode-bidi:isolate;text-align:right;overflow:hidden;text-overflow:ellipsis;white-space:normal}html[lang=fa] .property-card__title{white-space:normal!important;overflow:visible!important}",
  "attr": [
   {
    "s": "#mh-book iframe",
@@ -21,7 +21,7 @@
     "Bathrooms": "سرویس",
     "Min price": "حداقل قیمت",
     "Max price": "حداکثر قیمت",
-    "Any": "فرقی نداره"
+    "Any": "همه"
    }
   },
   {
