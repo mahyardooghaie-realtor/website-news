@@ -11,16 +11,6 @@
       "area_fa": "تورنتو"
     },
     {
-      "id": "d02",
-      "kind": "house",
-      "hood": "Uplands",
-      "image": "",
-      "title_en": "Luxury detached home",
-      "title_fa": "خونه ی ویلایی لوکس",
-      "area_en": "Thornhill",
-      "area_fa": "تورنهیل"
-    },
-    {
       "id": "d03",
       "kind": "condo",
       "hood": "Yonge & Sheppard",
