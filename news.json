@@ -2,6 +2,22 @@
   "updated": "2026-12-27",
   "items": [
     {
+      "id": "2026-12-foreign-buyer-ban-extended",
+      "date": "2026-12-27",
+      "expires": "2027-02-25",
+      "icon": "house-check",
+      "source_name_en": "Department of Finance Canada",
+      "source_name_fa": "وزارت دارایی کانادا",
+      "source_url": "https://www.canada.ca/en/department-finance/news/2026/12/legislation-passes-to-ease-grocery-costs-support-homeownership-and-encourage-homebuilding.html",
+      "link_url": "",
+      "title_en": "Foreign Buyer Ban Extended to January 1, 2029",
+      "title_fa": "ممنوعیت خرید خونه برای خارجی ها تا اول ژانویه ی 2029 تمدید شد",
+      "text_en": "The federal ban on home purchases by non-Canadians now runs until January 1, 2029. In the GTA, it covers condos and buildings with up to 3 units. It does not apply to citizens, permanent residents or people registered under the Indian Act. Some work permit holders, students and others may qualify for exceptions. Ottawa also plans to exempt new homes, but that is still only a plan.",
+      "text_fa": "قانون فدرال ممنوعیت خرید خونه برای غیرکانادایی ها تا اول ژانویه ی 2029 ادامه داره. توی GTA، شامل کاندو و ساختمون های تا 3 واحد می شه. شهروندها، دارنده های اقامت دائم و افراد ثبت شده طبق Indian Act مشمولش نیستن. بعضی دارنده های اجازه ی کار، دانشجوها و چند گروه دیگه ممکنه استثنا باشن. دولت می خواد خونه های نوساز رو هم معاف کنه، ولی هنوز اجرا نشده.",
+      "take_en": "For citizens and permanent residents, this rule changes nothing. If you have a work or study permit or live outside Canada, ask a real estate lawyer whether an exception fits you before you sign an offer.",
+      "take_fa": "برای شهروندها و دارنده های اقامت دائم، این قانون چیزی رو عوض نمی کنه. اگه اجازه ی کار یا تحصیل دارید یا خارج از کانادا زندگی می کنید، قبل از امضای آفر از وکیل ملکی بپرسید که استثناها شامل شما می شه یا نه."
+    },
+    {
       "id": "2026-12-low-ratio-mortgage-insurance",
       "date": "2026-12-27",
       "expires": "2027-02-25",
