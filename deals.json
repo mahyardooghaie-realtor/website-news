@@ -1,4 +1,354 @@
 {
-  "updated": "2026-12-27",
-  "items": []
+  "items": [
+    {
+      "id": "d01",
+      "kind": "condo",
+      "hood": "Yonge & Eglinton",
+      "image": "",
+      "title_en": "Condo",
+      "title_fa": "کاندو",
+      "area_en": "Toronto",
+      "area_fa": "تورنتو"
+    },
+    {
+      "id": "d02",
+      "kind": "house",
+      "hood": "Uplands",
+      "image": "",
+      "title_en": "Luxury detached home",
+      "title_fa": "خونه ی ویلایی لوکس",
+      "area_en": "Thornhill",
+      "area_fa": "تورنهیل"
+    },
+    {
+      "id": "d03",
+      "kind": "condo",
+      "hood": "Yonge & Sheppard",
+      "image": "",
+      "title_en": "Condo",
+      "title_fa": "کاندو",
+      "area_en": "North York",
+      "area_fa": "نورث یورک"
+    },
+    {
+      "id": "d04",
+      "kind": "condo",
+      "hood": "St. Andrew-Windfields",
+      "image": "",
+      "title_en": "Condo",
+      "title_fa": "کاندو",
+      "area_en": "North York",
+      "area_fa": "نورث یورک"
+    },
+    {
+      "id": "d05",
+      "kind": "condo",
+      "hood": "Beverley Glen",
+      "image": "",
+      "title_en": "Condo",
+      "title_fa": "کاندو",
+      "area_en": "Thornhill",
+      "area_fa": "تورنهیل"
+    },
+    {
+      "id": "d06",
+      "kind": "shop",
+      "hood": "Willowdale East",
+      "image": "",
+      "title_en": "Commercial unit",
+      "title_fa": "واحد تجاری",
+      "area_en": "North York",
+      "area_fa": "نورث یورک"
+    },
+    {
+      "id": "d07",
+      "kind": "house",
+      "hood": "Westbrook",
+      "image": "",
+      "title_en": "Detached home",
+      "title_fa": "خونه ی ویلایی",
+      "area_en": "Richmond Hill",
+      "area_fa": "ریچموندهیل"
+    },
+    {
+      "id": "d08",
+      "kind": "condo",
+      "hood": "Henry Farm",
+      "image": "",
+      "title_en": "Condo",
+      "title_fa": "کاندو",
+      "area_en": "North York",
+      "area_fa": "نورث یورک"
+    },
+    {
+      "id": "d09",
+      "kind": "condo",
+      "hood": "South Richvale",
+      "image": "",
+      "title_en": "Condo",
+      "title_fa": "کاندو",
+      "area_en": "Richmond Hill",
+      "area_fa": "ریچموندهیل"
+    },
+    {
+      "id": "d10",
+      "kind": "house",
+      "hood": "Patterson",
+      "image": "",
+      "title_en": "Residential unit",
+      "title_fa": "واحد مسکونی",
+      "area_en": "Vaughan",
+      "area_fa": "وان"
+    },
+    {
+      "id": "d11",
+      "kind": "house",
+      "hood": "South Richvale",
+      "image": "",
+      "title_en": "Residential unit",
+      "title_fa": "واحد مسکونی",
+      "area_en": "Richmond Hill",
+      "area_fa": "ریچموندهیل"
+    },
+    {
+      "id": "d12",
+      "kind": "condo",
+      "hood": "Bayview Village",
+      "image": "",
+      "title_en": "Condo",
+      "title_fa": "کاندو",
+      "area_en": "North York",
+      "area_fa": "نورث یورک"
+    },
+    {
+      "id": "d13",
+      "kind": "condo",
+      "hood": "Bayview Village",
+      "image": "",
+      "title_en": "Condo",
+      "title_fa": "کاندو",
+      "area_en": "North York",
+      "area_fa": "نورث یورک"
+    },
+    {
+      "id": "d14",
+      "kind": "condo",
+      "hood": "Bayview Village",
+      "image": "",
+      "title_en": "Condo",
+      "title_fa": "کاندو",
+      "area_en": "North York",
+      "area_fa": "نورث یورک"
+    },
+    {
+      "id": "d15",
+      "kind": "condo",
+      "hood": "Vaughan Corporate Centre",
+      "image": "",
+      "title_en": "Condo",
+      "title_fa": "کاندو",
+      "area_en": "Vaughan",
+      "area_fa": "وان"
+    },
+    {
+      "id": "d16",
+      "kind": "house",
+      "hood": "Lawrence Park South",
+      "image": "",
+      "title_en": "Residential unit",
+      "title_fa": "واحد مسکونی",
+      "area_en": "Toronto",
+      "area_fa": "تورنتو"
+    },
+    {
+      "id": "d17",
+      "kind": "house",
+      "hood": "Huron Heights",
+      "image": "",
+      "title_en": "Residential unit",
+      "title_fa": "واحد مسکونی",
+      "area_en": "Newmarket",
+      "area_fa": "نیومارکت"
+    },
+    {
+      "id": "d18",
+      "kind": "house",
+      "hood": "Newtonbrook East",
+      "image": "",
+      "title_en": "Detached home",
+      "title_fa": "خونه ی ویلایی",
+      "area_en": "North York",
+      "area_fa": "نورث یورک"
+    },
+    {
+      "id": "d19",
+      "kind": "house",
+      "hood": "North Richvale",
+      "image": "",
+      "title_en": "Residential unit",
+      "title_fa": "واحد مسکونی",
+      "area_en": "Richmond Hill",
+      "area_fa": "ریچموندهیل"
+    },
+    {
+      "id": "d20",
+      "kind": "house",
+      "hood": "Oak Ridges",
+      "image": "",
+      "title_en": "Detached home",
+      "title_fa": "خونه ی ویلایی",
+      "area_en": "Richmond Hill",
+      "area_fa": "ریچموندهیل"
+    },
+    {
+      "id": "d21",
+      "kind": "house",
+      "hood": "Hills of St Andrew",
+      "image": "",
+      "title_en": "Detached home",
+      "title_fa": "خونه ی ویلایی",
+      "area_en": "Aurora",
+      "area_fa": "اورورا"
+    },
+    {
+      "id": "d22",
+      "kind": "town",
+      "hood": "South Richvale",
+      "image": "",
+      "title_en": "Townhouse",
+      "title_fa": "تاون هاوس",
+      "area_en": "Richmond Hill",
+      "area_fa": "ریچموندهیل"
+    },
+    {
+      "id": "d23",
+      "kind": "condo",
+      "hood": "Commerce Valley",
+      "image": "",
+      "title_en": "Condo",
+      "title_fa": "کاندو",
+      "area_en": "Markham",
+      "area_fa": "مارکهام"
+    },
+    {
+      "id": "d24",
+      "kind": "house",
+      "hood": "Jefferson",
+      "image": "",
+      "title_en": "Residential unit",
+      "title_fa": "واحد مسکونی",
+      "area_en": "Richmond Hill",
+      "area_fa": "ریچموندهیل"
+    },
+    {
+      "id": "d25",
+      "kind": "town",
+      "hood": "Beverley Glen",
+      "image": "",
+      "title_en": "Townhouse",
+      "title_fa": "تاون هاوس",
+      "area_en": "Thornhill",
+      "area_fa": "تورنهیل"
+    },
+    {
+      "id": "d26",
+      "kind": "house",
+      "hood": "Westbrook",
+      "image": "",
+      "title_en": "Semi-detached home",
+      "title_fa": "خونه ی نیمه ویلایی",
+      "area_en": "Richmond Hill",
+      "area_fa": "ریچموندهیل"
+    },
+    {
+      "id": "d27",
+      "kind": "house",
+      "hood": "Rouge Woods",
+      "image": "",
+      "title_en": "Detached home",
+      "title_fa": "خونه ی ویلایی",
+      "area_en": "Richmond Hill",
+      "area_fa": "ریچموندهیل"
+    },
+    {
+      "id": "d28",
+      "kind": "house",
+      "hood": "Holland Landing",
+      "image": "",
+      "title_en": "Detached home",
+      "title_fa": "خونه ی ویلایی",
+      "area_en": "East Gwillimbury",
+      "area_fa": "ایست گوئیلیمبری"
+    },
+    {
+      "id": "d29",
+      "kind": "town",
+      "hood": "Hillcrest Village",
+      "image": "",
+      "title_en": "Condo townhouse",
+      "title_fa": "کاندو تاون هاوس",
+      "area_en": "North York",
+      "area_fa": "نورث یورک"
+    },
+    {
+      "id": "d30",
+      "kind": "house",
+      "hood": "Queensville",
+      "image": "",
+      "title_en": "Detached home",
+      "title_fa": "خونه ی ویلایی",
+      "area_en": "East Gwillimbury",
+      "area_fa": "ایست گوئیلیمبری"
+    },
+    {
+      "id": "d31",
+      "kind": "house",
+      "hood": "Glenway Estates",
+      "image": "",
+      "title_en": "Detached home",
+      "title_fa": "خونه ی ویلایی",
+      "area_en": "Newmarket",
+      "area_fa": "نیومارکت"
+    },
+    {
+      "id": "d32",
+      "kind": "house",
+      "hood": "Bayview Hill",
+      "image": "",
+      "title_en": "Residential unit",
+      "title_fa": "واحد مسکونی",
+      "area_en": "Richmond Hill",
+      "area_fa": "ریچموندهیل"
+    },
+    {
+      "id": "d33",
+      "kind": "house",
+      "hood": "Aurora Heights",
+      "image": "",
+      "title_en": "Residential unit",
+      "title_fa": "واحد مسکونی",
+      "area_en": "Aurora",
+      "area_fa": "اورورا"
+    },
+    {
+      "id": "d34",
+      "kind": "house",
+      "hood": "Weston",
+      "image": "",
+      "title_en": "Detached home",
+      "title_fa": "خونه ی ویلایی",
+      "area_en": "Toronto",
+      "area_fa": "تورنتو"
+    },
+    {
+      "id": "d35",
+      "kind": "house",
+      "hood": "Jefferson",
+      "image": "",
+      "title_en": "Residential unit",
+      "title_fa": "واحد مسکونی",
+      "area_en": "Richmond Hill",
+      "area_fa": "ریچموندهیل"
+    }
+  ]
 }
