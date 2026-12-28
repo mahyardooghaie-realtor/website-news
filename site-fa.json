@@ -1,0 +1,52 @@
+{
+ "css": "html[lang=fa] .property-card__title a{display:block;direction:ltr;unicode-bidi:isolate;text-align:right}",
+ "attr": [
+  {
+   "s": "#mh-book iframe",
+   "a": "src",
+   "add": "&hl=fa"
+  },
+  {
+   "s": "#mh-book a",
+   "a": "href",
+   "add": "&hl=fa"
+  }
+ ],
+ "text": [
+  {
+   "s": "form",
+   "m": {
+    "Any type": "همه ی نوع ها",
+    "Bedrooms": "اتاق خواب",
+    "Bathrooms": "سرویس",
+    "Min price": "حداقل قیمت",
+    "Max price": "حداکثر قیمت",
+    "Any": "فرقی نداره"
+   }
+  },
+  {
+   "s": ".property-card__eyebrow",
+   "m": {
+    "Detached": "خونه ی ویلایی",
+    "Semi-Detached": "خونه ی نیمه ویلایی",
+    "Condo": "کاندو",
+    "Condo Apt": "کاندو",
+    "Condo Apartment": "کاندو",
+    "Condo Townhouse": "کاندو تاون هاوس",
+    "Townhouse": "تاون هاوس",
+    "Att/Row/Townhouse": "تاون هاوس",
+    "Att/Row/Twnhouse": "تاون هاوس",
+    "Duplex": "دوبلکس",
+    "Triplex": "تریپلکس",
+    "Multiplex": "مولتی پلکس",
+    "Vacant Land": "زمین",
+    "Commercial/Retail": "ملک تجاری",
+    "Commercial Retail": "ملک تجاری",
+    "Office": "دفتر",
+    "Industrial": "صنعتی",
+    "Sale Of Business": "فروش بیزینس",
+    "Investment": "ملک سرمایه گذاری"
+   }
+  }
+ ]
+}
