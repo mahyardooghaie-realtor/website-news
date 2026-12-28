@@ -27,7 +27,7 @@ var b=el("button","gm",T.m);b.type="button";b.onclick=function(){b.textContent=x
 l.appendChild(c);});
 f.appendChild(lk(T.a,U,"g1"));f.appendChild(lk(T.w,U+"/review","g2"));
 [[T.p,-1],[T.x,1]].forEach(function(k){var b=el("button","",(k[1]===1)===!fa?"\u203a":"\u2039");b.type="button";b.setAttribute("aria-label",k[0]);b.onclick=function(){l.scrollBy({left:k[1]*(fa?-1:1)*(l.firstChild.offsetWidth+18),behavior:"smooth"});};z.appendChild(b);});
-f.appendChild(z);[t,l,f,lk("Powered by Featurable","https://featurable.com","gz")].forEach(function(e){s.appendChild(e);});at.parentNode.insertBefore(s,at);
+f.appendChild(z);[t,l,f,lk("Powered by Featurable","https://featurable.com","gz")].forEach(function(e){s.appendChild(e);});at.parentNode.insertBefore(s,at);if(at.id==="testimonial_module"){at.style.display="none";}
 l.querySelectorAll(".gc").forEach(function(c){var x=c.querySelector(".gx");if(x.scrollHeight<=x.clientHeight+4){c.querySelector(".gm").style.visibility="hidden";}});
 }
 function go(){fetch("https://api.featurable.com/v2/widgets/"+ID).then(function(r){return r.json();}).then(function(j){var w=j.widget||{},m=w.gbpLocationSummary||{};draw({averageRating:m.rating,totalReviewCount:m.reviewsCount,reviews:(w.reviews||[]).map(function(v){return {comment:v.originalText||v.text,createTime:v.publishedAt,starRating:(v.rating||{}).value,reviewer:{displayName:(v.author||{}).name,photo:(v.author||{}).avatarUrl}};})});}).catch(function(){});}
