@@ -1,0 +1,47 @@
+{
+ "text": {
+  "Describe the home you're looking for": "بگید دنبال چه خونه ای هستید",
+  "Use your own words: type, area, budget and must-haves. We match new listings by meaning.": "با زبون خودتون بنویسید: نوع خونه، منطقه، بودجه و چیزهایی که حتما می خواید. ملک های جدید بر اساس همین توضیح پیدا می شن.",
+  "Buy or rent": "خرید یا اجاره",
+  "Buy": "خرید",
+  "Rent": "اجاره",
+  "Make your search more specific": "جستجوی دقیق تر",
+  "Get my listing alerts": "ملک های جدید رو برام بفرستید",
+  "Optional. Updates and features help us compare your home with the right sales.": "اختیاریه. بازسازی ها و امکانات خونه کمک می کنه با فروش های مشابه درست مقایسه بشه.",
+  "Submit": "ارسال",
+  "Results received from this calculator are designed for comparative purposes only, and accuracy is not guaranteed. This website does not guarantee the accuracy of any information available, and is not responsible for any errors, omissions, or misrepresentations.": "نتیجه ی این ماشین حساب فقط برای مقایسه ست و دقیق بودنش تضمین نمی شه. این سایت درستی هیچ کدوم از اطلاعات رو تضمین نمی کنه و مسئول اشتباه، جا افتادگی یا اطلاعات نادرست نیست."
+ },
+ "placeholder": {
+  "e.g. A 3-bedroom detached house in Richmond Hill near good schools, with a big backyard, under $1.5M": "مثلا: خونه ی ویلایی سه خوابه در ریچموندهیل، نزدیک مدرسه ی خوب، با حیاط بزرگ، زیر یک و نیم میلیون دلار",
+  "Type a city": "اسم شهر رو بنویسید",
+  "No min": "بدون حداقل",
+  "No max": "بدون حداکثر",
+  "Create a password": "یه رمز بسازید",
+  "e.g. Renovated kitchen in 2022, finished basement with a separate entrance, south-facing backyard, 2-car garage": "مثلا: آشپزخونه ی بازسازی شده در سال ۲۰۲۲، زیرزمین تموم شده با ورودی جدا، حیاط رو به جنوب، گاراژ دو ماشینه"
+ },
+ "title": {
+  "/listing-alert": "خبر ملک های جدید",
+  "/home-evaluation": "ارزش خونه تون چقدره؟",
+  "/mortgage-calculator": "ماشین حساب وام مسکن",
+  "/mortgage-affordability-calculator": "چقدر وام می تونم بگیرم؟",
+  "/land-transfer-tax-calculator": "ماشین حساب مالیات انتقال ملک",
+  "/listings": "ملک های من",
+  "/available-listings": "ملک های موجود",
+  "/pre-construction": "پیش فروش و نوساز",
+  "/market-report": "گزارش بازار مسکن",
+  "/contact": "تماس با من",
+  "/testimonials": "نظر مشتری ها",
+  "/news": "خبرهای املاک",
+  "/page/videos": "ویدیوهای املاک به فارسی",
+  "/page/thornhill": "خونه و محله های تورنهیل",
+  "/page/richmond-hill": "خونه و محله های ریچموندهیل",
+  "/page/markham": "خونه و محله های مارکهام",
+  "/page/vaughan": "خونه و محله های وان",
+  "/page/aurora": "خونه و محله های اورورا",
+  "/page/newmarket": "خونه و محله های نیومارکت",
+  "/page/east-gwillimbury": "خونه و محله های ایست گوئیلیمبری",
+  "/page/north-york": "خونه و محله های نورث یورک",
+  "/page/toronto": "خونه و محله های تورنتو"
+ },
+ "suffix": " | مهیار دوغایی"
+}
